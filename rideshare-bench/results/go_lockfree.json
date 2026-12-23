@@ -1,0 +1,70 @@
+{
+  "variant": "Go (go version go1.27.4-X:nodwarf5 linux/amd64, xsync + GC)",
+  "runtime": "go",
+  "runtime_version": "go1.27.4-X:nodwarf5",
+  "valhalla_enabled": false,
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 9.03,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 6619,
+    "cell_crossings": 84816798,
+    "end_active_drivers": 100003
+  },
+  "throughput": {
+    "elapsed_sec": 60.037561,
+    "total_ops": 306931706,
+    "ops_per_sec": 5112328.00,
+    "gps_ops": 184160239,
+    "nearby_ops": 61380489,
+    "match_ops": 46043102,
+    "churn_ops": 15347876,
+    "blackhole": 3737816969
+  },
+  "latency_ns": {
+    "all": {"count":306931706,"mean":3033.96,"p50":760,"p90":7303,"p99":24127,"p999":52831,"p9999":130047,"max":8171519},
+    "gps_update": {"count":184160239,"mean":646.32,"p50":530,"p90":960,"p99":1960,"p999":6183,"p9999":38847,"max":7884799},
+    "nearby_query": {"count":61380489,"mean":6957.31,"p50":5051,"p90":13975,"p99":27759,"p999":42431,"p9999":152575,"max":8171519},
+    "match_and_route": {"count":46043102,"mean":8127.20,"p50":5863,"p90":15871,"p99":42591,"p999":94527,"p9999":215039,"max":7258111},
+    "pool_churn": {"count":15347876,"mean":713.23,"p50":680,"p90":1180,"p99":2211,"p999":6211,"p9999":35839,"max":5419007}
+  },
+  "cpu_measured": {
+    "user_sec": 948.2400,
+    "sys_sec": 2.9700,
+    "total_sec": 951.2100,
+    "ns_per_op": 3099.09
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 0.0000,
+    "jit_vm_threads_sec": 0.0000,
+    "worker_threads_sec": 951.2100,
+    "other_threads_sec": 0.0000
+  },
+  "memory_mib": {
+    "avg_rss": 180.41,
+    "peak_measured_rss": 195.74,
+    "vm_hwm": 197.84
+  },
+  "gc": {
+    "available": true,
+    "collections": 926,
+    "time_ms": 124
+  },
+  "go_extra": {
+    "alloc_total_bytes": 69478936296,
+    "alloc_gib_per_sec": 1.078,
+    "alloc_bytes_per_op": 226.4,
+    "gc_pause_count": 926,
+    "gc_pause_total_ms": 124.04,
+    "gc_pause_max_ms": 0.317
+  }
+}

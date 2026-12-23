@@ -1,0 +1,20 @@
+# IDE
+.idea/
+
+# Java / Maven / Rust build outputs
+target/
+target-*/
+*.class
+*.jar
+
+# Go compiled binary
+rideshare-bench/go-bench/go-bench
+
+# Large raw binary profiler dumps (parsed summaries in *.profile.json and *.md are kept)
+*.jfr
+*.perf.data
+*.pprof
+
+# Python
+__pycache__/
+*.pyc

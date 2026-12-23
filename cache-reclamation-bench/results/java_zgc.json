@@ -1,0 +1,51 @@
+{
+  "variant": "Java 28 EA (Caffeine 3.3.1, ZGC Adaptive Heap)",
+  "runtime": "java",
+  "runtime_version": "28-ea+21-1707",
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "capacity": 250000,
+    "keyspace": 2000000,
+    "alpha": 0.9900,
+    "ttl_sec": 5,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "throughput": {
+    "elapsed_sec": 60.000282,
+    "total_ops": 494705551,
+    "ops_per_sec": 8245053.80,
+    "get_ops": 420493340,
+    "get_hits": 318135068,
+    "get_misses": 102358272,
+    "get_hit_rate_pct": 75.66,
+    "insert_ops": 49471251,
+    "invalidate_ops": 24740960,
+    "end_cache_size": 249998,
+    "blackhole": 1478399152552436343
+  },
+  "latency_ns": {
+    "all": {"count":494705551,"mean":1780.34,"p50":290,"p90":700,"p99":1120,"p999":1880,"p9999":7323,"max":676331519},
+    "get": {"count":420493340,"mean":1638.18,"p50":210,"p90":680,"p99":1090,"p999":1760,"p9999":6603,"max":676331519},
+    "insert": {"count":49471251,"mean":1904.42,"p50":490,"p90":850,"p99":1290,"p999":2561,"p9999":9527,"max":671088639},
+    "invalidate": {"count":24740960,"mean":3948.45,"p50":240,"p90":560,"p99":990,"p999":2711,"p9999":14639103,"max":676331519}
+  },
+  "cpu_measured": {
+    "user_sec": 344.4600,
+    "sys_sec": 6.3600,
+    "total_sec": 350.8200,
+    "ns_per_op": 709.15
+  },
+  "memory_mib": {
+    "avg_rss": 13521.52,
+    "peak_measured_rss": 14719.02,
+    "vm_hwm": 14719.02
+  },
+  "gc": {
+    "available": true,
+    "collections": 168,
+    "time_ms": 40478
+  }
+}

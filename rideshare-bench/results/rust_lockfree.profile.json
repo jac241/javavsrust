@@ -1,0 +1,104 @@
+{
+  "profiler": "perf (cpu/cycles + DWARF srcline + /proc/self/task)",
+  "total_measured_cpu_sec": 917.72,
+  "total_ops": 311814334,
+  "samples_total": 462156,
+  "samples_worker": 462156,
+  "samples_failed_or_unwound": 31331,
+  "thread_groups_cpu_sec": {
+    "gc_threads": 0.0,
+    "jit_vm_threads": 0.0,
+    "worker_threads": 917.71,
+    "other_threads": 0.01
+  },
+  "buckets_cpu_sec": {
+    "memory_gc_reclaim": 113.6901,
+    "memory_alloc_copy": 22.095,
+    "concurrency_sync": 248.0456,
+    "app_logic": 337.3789,
+    "harness_overhead": 126.1485,
+    "runtime_kernel_other": 70.3619
+  },
+  "rollup_pct": {
+    "memory_management": 14.8,
+    "concurrency_sync": 27.03,
+    "app_logic": 36.76,
+    "runtime_harness_os": 21.41
+  },
+  "jfr_extra": {
+    "available": false,
+    "alloc_total_bytes": 0,
+    "alloc_gib_per_sec": 0.0,
+    "alloc_bytes_per_op": 0.0,
+    "gc_pause_count": 0,
+    "gc_pause_total_ms": 0.0,
+    "gc_pause_max_ms": 0.0,
+    "gc_concurrent_count": 0,
+    "gc_concurrent_total_ms": 0.0,
+    "zgc_alloc_stall_count": 0,
+    "zgc_alloc_stall_total_ms": 0.0,
+    "top_alloc_classes": []
+  },
+  "top_hotspots": [
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (papaya/raw/mod.rs:361)",
+      "bucket": "concurrency_sync",
+      "samples": 81528,
+      "pct_of_worker": 17.64
+    },
+    {
+      "symbol": "[unknown]",
+      "bucket": "runtime_kernel_other",
+      "samples": 31331,
+      "pct_of_worker": 6.78
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (core/src/ptr/non_null.rs:1663)",
+      "bucket": "app_logic",
+      "samples": 22953,
+      "pct_of_worker": 4.97
+    },
+    {
+      "symbol": "<rust_bench::road_graph::RoadGraph>::route (road_graph.rs:260)",
+      "bucket": "app_logic",
+      "samples": 22914,
+      "pct_of_worker": 4.96
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (core/src/ptr/const_ptr.rs:38)",
+      "bucket": "app_logic",
+      "samples": 22862,
+      "pct_of_worker": 4.95
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates",
+      "bucket": "app_logic",
+      "samples": 20502,
+      "pct_of_worker": 4.44
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (papaya/raw/mod.rs:341)",
+      "bucket": "concurrency_sync",
+      "samples": 12617,
+      "pct_of_worker": 2.73
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (driver_pool.rs:351)",
+      "bucket": "app_logic",
+      "samples": 12605,
+      "pct_of_worker": 2.73
+    },
+    {
+      "symbol": "<rust_bench::driver_pool::DriverPool>::collect_candidates (driver_pool.rs:354)",
+      "bucket": "app_logic",
+      "samples": 12178,
+      "pct_of_worker": 2.64
+    },
+    {
+      "symbol": "rust_bench::run_worker (seize/raw/collector.rs:120)",
+      "bucket": "memory_gc_reclaim",
+      "samples": 10413,
+      "pct_of_worker": 2.25
+    }
+  ]
+}

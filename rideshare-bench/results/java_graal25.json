@@ -1,0 +1,66 @@
+{
+  "variant": "Oracle GraalVM 25 (ZGC, Graal JIT)",
+  "runtime": "java",
+  "runtime_version": "25.0.4.1+1-LTS-jvmci-25.3-b22",
+  "valhalla_enabled": false,
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 8.97,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 6115,
+    "cell_crossings": 72544161,
+    "end_active_drivers": 100000
+  },
+  "throughput": {
+    "elapsed_sec": 60.005512,
+    "total_ops": 262535004,
+    "ops_per_sec": 4375181.47,
+    "gps_ops": 157518601,
+    "nearby_ops": 52508664,
+    "match_ops": 39383897,
+    "churn_ops": 13123842,
+    "blackhole": 3643459877
+  },
+  "latency_ns": {
+    "all": {"count":262535004,"mean":3567.81,"p50":730,"p90":9207,"p99":32959,"p999":79743,"p9999":159231,"max":2971647},
+    "gps_update": {"count":157518601,"mean":587.71,"p50":510,"p90":960,"p99":1740,"p999":3761,"p9999":10103,"max":1569791},
+    "nearby_query": {"count":52508664,"mean":8022.31,"p50":5511,"p90":15775,"p99":38047,"p999":69119,"p9999":125951,"max":2826239},
+    "match_and_route": {"count":39383897,"mean":10528.30,"p50":6851,"p90":20975,"p99":65119,"p999":139903,"p9999":243455,"max":2971647},
+    "pool_churn": {"count":13123842,"mean":625.84,"p50":570,"p90":1080,"p99":2081,"p999":7351,"p9999":15255,"max":984575}
+  },
+  "cpu_measured": {
+    "user_sec": 982.9900,
+    "sys_sec": 2.6700,
+    "total_sec": 985.6600,
+    "ns_per_op": 3754.39
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 26.8500,
+    "jit_vm_threads_sec": 3.4100,
+    "worker_threads_sec": 954.0200,
+    "other_threads_sec": 0.0400
+  },
+  "memory_mib": {
+    "avg_rss": 18373.07,
+    "peak_measured_rss": 18732.25,
+    "vm_hwm": 18757.67
+  },
+  "gc": {
+    "available": true,
+    "collections": 205,
+    "time_ms": 24163
+  },
+  "measure_window_epoch_ns": {
+    "start": 1797551294215826925,
+    "end": 1797551354221345365
+  }
+}

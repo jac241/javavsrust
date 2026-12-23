@@ -1,0 +1,200 @@
+[2026-12-21T16:34:26.406-0500][0.005s][info][gc] Using The Z Garbage Collector
+[2026-12-21T16:34:27.502-0500][1.101s][info][gc] GC(0) Major Collection (Warmup)
+[2026-12-21T16:34:27.502-0500][1.101s][info][gc,phases] GC(0) Y: Young Generation
+[2026-12-21T16:34:27.503-0500][1.101s][info][gc,phases] GC(0) Y: Pause Mark Start (Major) 0.017ms
+[2026-12-21T16:34:27.538-0500][1.137s][info][gc,phases] GC(0) Y: Concurrent Mark 35.521ms
+[2026-12-21T16:34:27.539-0500][1.137s][info][gc,phases] GC(0) Y: Pause Mark End 0.014ms
+[2026-12-21T16:34:27.539-0500][1.137s][info][gc,phases] GC(0) Y: Concurrent Mark Free 0.011ms
+[2026-12-21T16:34:27.539-0500][1.137s][info][gc,phases] GC(0) Y: Concurrent Reset Relocation Set 0.000ms
+[2026-12-21T16:34:27.542-0500][1.141s][info][gc,phases] GC(0) Y: Concurrent Select Relocation Set 3.591ms
+[2026-12-21T16:34:27.542-0500][1.141s][info][gc,phases] GC(0) Y: Pause Relocate Start 0.005ms
+[2026-12-21T16:34:27.573-0500][1.171s][info][gc,phases] GC(0) Y: Concurrent Relocate 30.583ms
+[2026-12-21T16:34:27.573-0500][1.171s][info][gc,phases] GC(0) Y: Young Generation 1644M(10%)->306M(2%) 0.071s
+[2026-12-21T16:34:27.573-0500][1.171s][info][gc,phases] GC(0) O: Old Generation
+[2026-12-21T16:34:27.573-0500][1.172s][info][gc,phases] GC(0) O: Concurrent Mark 0.367ms
+[2026-12-21T16:34:27.574-0500][1.172s][info][gc,phases] GC(0) O: Pause Mark End 0.009ms
+[2026-12-21T16:34:27.574-0500][1.172s][info][gc,phases] GC(0) O: Concurrent Mark Free 0.001ms
+[2026-12-21T16:34:27.574-0500][1.173s][info][gc,phases] GC(0) O: Concurrent Process Non-Strong 0.950ms
+[2026-12-21T16:34:27.574-0500][1.173s][info][gc,phases] GC(0) O: Concurrent Reset Relocation Set 0.000ms
+[2026-12-21T16:34:27.575-0500][1.173s][info][gc,phases] GC(0) O: Concurrent Select Relocation Set 0.208ms
+[2026-12-21T16:34:27.575-0500][1.174s][info][gc,phases] GC(0) O: Concurrent Remap Roots 0.516ms
+[2026-12-21T16:34:27.575-0500][1.174s][info][gc,phases] GC(0) O: Pause Relocate Start 0.005ms
+[2026-12-21T16:34:27.575-0500][1.174s][info][gc,phases] GC(0) O: Concurrent Relocate 0.023ms
+[2026-12-21T16:34:27.575-0500][1.174s][info][gc,phases] GC(0) O: Old Generation 306M(2%)->312M(2%) 0.002s
+[2026-12-21T16:34:27.575-0500][1.174s][info][gc       ] GC(0) Major Collection (Warmup) 1644M(10%)->312M(2%) 0.073s
+[2026-12-21T16:34:29.400-0500][2.998s][info][gc       ] GC(1) Major Collection (Warmup)
+[2026-12-21T16:34:29.400-0500][2.998s][info][gc,phases] GC(1) Y: Young Generation
+[2026-12-21T16:34:29.400-0500][2.998s][info][gc,phases] GC(1) Y: Pause Mark Start (Major) 0.012ms
+[2026-12-21T16:34:29.444-0500][3.042s][info][gc,phases] GC(1) Y: Concurrent Mark 43.670ms
+[2026-12-21T16:34:29.444-0500][3.042s][info][gc,phases] GC(1) Y: Pause Mark End 0.029ms
+[2026-12-21T16:34:29.444-0500][3.042s][info][gc,phases] GC(1) Y: Concurrent Mark Free 0.016ms
+[2026-12-21T16:34:29.444-0500][3.042s][info][gc,phases] GC(1) Y: Concurrent Reset Relocation Set 0.056ms
+[2026-12-21T16:34:29.446-0500][3.045s][info][gc,phases] GC(1) Y: Concurrent Select Relocation Set 2.243ms
+[2026-12-21T16:34:29.446-0500][3.045s][info][gc,phases] GC(1) Y: Pause Relocate Start 0.009ms
+[2026-12-21T16:34:29.478-0500][3.076s][info][gc,phases] GC(1) Y: Concurrent Relocate 31.477ms
+[2026-12-21T16:34:29.478-0500][3.076s][info][gc,phases] GC(1) Y: Young Generation 3286M(20%)->290M(2%) 0.078s
+[2026-12-21T16:34:29.478-0500][3.076s][info][gc,phases] GC(1) O: Old Generation
+[2026-12-21T16:34:29.478-0500][3.077s][info][gc,phases] GC(1) O: Concurrent Mark 0.423ms
+[2026-12-21T16:34:29.478-0500][3.077s][info][gc,phases] GC(1) O: Pause Mark End 0.013ms
+[2026-12-21T16:34:29.479-0500][3.077s][info][gc,phases] GC(1) O: Concurrent Mark Free 0.000ms
+[2026-12-21T16:34:29.480-0500][3.079s][info][gc,phases] GC(1) O: Concurrent Process Non-Strong 1.567ms
+[2026-12-21T16:34:29.480-0500][3.079s][info][gc,phases] GC(1) O: Concurrent Reset Relocation Set 0.000ms
+[2026-12-21T16:34:29.480-0500][3.079s][info][gc,phases] GC(1) O: Concurrent Select Relocation Set 0.066ms
+[2026-12-21T16:34:29.481-0500][3.079s][info][gc,phases] GC(1) O: Concurrent Remap Roots 0.603ms
+[2026-12-21T16:34:29.481-0500][3.079s][info][gc,phases] GC(1) O: Pause Relocate Start 0.012ms
+[2026-12-21T16:34:29.481-0500][3.079s][info][gc,phases] GC(1) O: Concurrent Relocate 0.018ms
+[2026-12-21T16:34:29.481-0500][3.079s][info][gc,phases] GC(1) O: Old Generation 290M(2%)->296M(2%) 0.003s
+[2026-12-21T16:34:29.481-0500][3.079s][info][gc       ] GC(1) Major Collection (Warmup) 3286M(20%)->296M(2%) 0.081s
+[2026-12-21T16:34:32.332-0500][5.931s][info][gc       ] GC(2) Major Collection (Warmup)
+[2026-12-21T16:34:32.332-0500][5.931s][info][gc,phases] GC(2) Y: Young Generation
+[2026-12-21T16:34:32.333-0500][5.931s][info][gc,phases] GC(2) Y: Pause Mark Start (Major) 0.013ms
+[2026-12-21T16:34:32.377-0500][5.975s][info][gc,phases] GC(2) Y: Concurrent Mark 44.233ms
+[2026-12-21T16:34:32.377-0500][5.975s][info][gc,phases] GC(2) Y: Pause Mark End 0.013ms
+[2026-12-21T16:34:32.377-0500][5.976s][info][gc,phases] GC(2) Y: Concurrent Mark Free 0.013ms
+[2026-12-21T16:34:32.377-0500][5.976s][info][gc,phases] GC(2) Y: Concurrent Reset Relocation Set 0.073ms
+[2026-12-21T16:34:32.385-0500][5.983s][info][gc,phases] GC(2) Y: Concurrent Select Relocation Set 7.343ms
+[2026-12-21T16:34:32.385-0500][5.983s][info][gc,phases] GC(2) Y: Pause Relocate Start 0.009ms
+[2026-12-21T16:34:32.419-0500][6.018s][info][gc,phases] GC(2) Y: Concurrent Relocate 34.440ms
+[2026-12-21T16:34:32.419-0500][6.018s][info][gc,phases] GC(2) Y: Young Generation 4922M(30%)->282M(2%) 0.087s
+[2026-12-21T16:34:32.419-0500][6.018s][info][gc,phases] GC(2) O: Old Generation
+[2026-12-21T16:34:32.420-0500][6.018s][info][gc,phases] GC(2) O: Concurrent Mark 0.611ms
+[2026-12-21T16:34:32.420-0500][6.018s][info][gc,phases] GC(2) O: Pause Mark End 0.014ms
+[2026-12-21T16:34:32.420-0500][6.018s][info][gc,phases] GC(2) O: Concurrent Mark Free 0.001ms
+[2026-12-21T16:34:32.422-0500][6.020s][info][gc,phases] GC(2) O: Concurrent Process Non-Strong 1.756ms
+[2026-12-21T16:34:32.422-0500][6.020s][info][gc,phases] GC(2) O: Concurrent Reset Relocation Set 0.000ms
+[2026-12-21T16:34:32.422-0500][6.020s][info][gc,phases] GC(2) O: Concurrent Select Relocation Set 0.066ms
+[2026-12-21T16:34:32.423-0500][6.022s][info][gc,phases] GC(2) O: Concurrent Remap Roots 1.369ms
+[2026-12-21T16:34:32.423-0500][6.022s][info][gc,phases] GC(2) O: Pause Relocate Start 0.008ms
+[2026-12-21T16:34:32.423-0500][6.022s][info][gc,phases] GC(2) O: Concurrent Relocate 0.018ms
+[2026-12-21T16:34:32.423-0500][6.022s][info][gc,phases] GC(2) O: Old Generation 282M(2%)->296M(2%) 0.004s
+[2026-12-21T16:34:32.423-0500][6.022s][info][gc       ] GC(2) Major Collection (Warmup) 4922M(30%)->296M(2%) 0.091s
+[2026-12-21T16:34:54.581-0500][28.179s][info][gc       ] GC(3) Minor Collection (Allocation Rate)
+[2026-12-21T16:34:54.581-0500][28.179s][info][gc,phases] GC(3) y: Young Generation
+[2026-12-21T16:34:54.581-0500][28.180s][info][gc,phases] GC(3) y: Pause Mark Start 0.011ms
+[2026-12-21T16:34:54.963-0500][28.562s][info][gc,phases] GC(3) y: Concurrent Mark 382.197ms
+[2026-12-21T16:34:54.963-0500][28.562s][info][gc,phases] GC(3) y: Pause Mark End 0.013ms
+[2026-12-21T16:34:54.964-0500][28.562s][info][gc,phases] GC(3) y: Concurrent Mark Free 0.005ms
+[2026-12-21T16:34:54.964-0500][28.562s][info][gc,phases] GC(3) y: Concurrent Reset Relocation Set 0.177ms
+[2026-12-21T16:34:54.969-0500][28.567s][info][gc,phases] GC(3) y: Concurrent Select Relocation Set 5.100ms
+[2026-12-21T16:34:54.970-0500][28.568s][info][gc,phases] GC(3) y: Pause Relocate Start 0.009ms
+[2026-12-21T16:34:55.135-0500][28.733s][info][gc,phases] GC(3) y: Concurrent Relocate 165.377ms
+[2026-12-21T16:34:55.135-0500][28.733s][info][gc,phases] GC(3) y: Young Generation 12544M(77%)->1064M(6%) 0.554s
+[2026-12-21T16:34:55.135-0500][28.733s][info][gc       ] GC(3) Minor Collection (Allocation Rate) 12544M(77%)->1064M(6%) 0.554s
+[2026-12-21T16:35:02.264-0500][35.862s][info][gc       ] GC(4) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:02.264-0500][35.862s][info][gc,phases] GC(4) y: Young Generation
+[2026-12-21T16:35:02.264-0500][35.862s][info][gc,phases] GC(4) y: Pause Mark Start 0.017ms
+[2026-12-21T16:35:02.535-0500][36.133s][info][gc,phases] GC(4) y: Concurrent Mark 270.807ms
+[2026-12-21T16:35:02.535-0500][36.133s][info][gc,phases] GC(4) y: Pause Mark End 0.014ms
+[2026-12-21T16:35:02.535-0500][36.133s][info][gc,phases] GC(4) y: Concurrent Mark Free 0.004ms
+[2026-12-21T16:35:02.535-0500][36.134s][info][gc,phases] GC(4) y: Concurrent Reset Relocation Set 0.164ms
+[2026-12-21T16:35:02.537-0500][36.136s][info][gc,phases] GC(4) y: Concurrent Select Relocation Set 2.014ms
+[2026-12-21T16:35:02.537-0500][36.136s][info][gc,phases] GC(4) y: Pause Relocate Start 0.010ms
+[2026-12-21T16:35:02.674-0500][36.272s][info][gc,phases] GC(4) y: Concurrent Relocate 136.776ms
+[2026-12-21T16:35:02.674-0500][36.273s][info][gc,phases] GC(4) y: Young Generation 12484M(76%)->896M(5%) 0.410s
+[2026-12-21T16:35:02.674-0500][36.273s][info][gc       ] GC(4) Minor Collection (Allocation Rate) 12484M(76%)->896M(5%) 0.410s
+[2026-12-21T16:35:09.885-0500][43.483s][info][gc       ] GC(5) Major Collection (Proactive)
+[2026-12-21T16:35:09.885-0500][43.483s][info][gc,phases] GC(5) Y: Young Generation
+[2026-12-21T16:35:09.885-0500][43.484s][info][gc,phases] GC(5) Y: Pause Mark Start (Major) 0.017ms
+[2026-12-21T16:35:10.151-0500][43.749s][info][gc,phases] GC(5) Y: Concurrent Mark 265.780ms
+[2026-12-21T16:35:10.151-0500][43.750s][info][gc,phases] GC(5) Y: Pause Mark End 0.015ms
+[2026-12-21T16:35:10.151-0500][43.750s][info][gc,phases] GC(5) Y: Concurrent Mark Free 0.003ms
+[2026-12-21T16:35:10.151-0500][43.750s][info][gc,phases] GC(5) Y: Concurrent Reset Relocation Set 0.203ms
+[2026-12-21T16:35:10.156-0500][43.754s][info][gc,phases] GC(5) Y: Concurrent Select Relocation Set 4.459ms
+[2026-12-21T16:35:10.156-0500][43.754s][info][gc,phases] GC(5) Y: Pause Relocate Start 0.008ms
+[2026-12-21T16:35:10.263-0500][43.861s][info][gc,phases] GC(5) Y: Concurrent Relocate 106.799ms
+[2026-12-21T16:35:10.263-0500][43.861s][info][gc,phases] GC(5) Y: Young Generation 12512M(76%)->822M(5%) 0.378s
+[2026-12-21T16:35:10.263-0500][43.861s][info][gc,phases] GC(5) O: Old Generation
+[2026-12-21T16:35:10.275-0500][43.873s][info][gc,phases] GC(5) O: Concurrent Mark 11.982ms
+[2026-12-21T16:35:10.275-0500][43.873s][info][gc,phases] GC(5) O: Pause Mark End 0.011ms
+[2026-12-21T16:35:10.275-0500][43.873s][info][gc,phases] GC(5) O: Concurrent Mark Free 0.003ms
+[2026-12-21T16:35:10.277-0500][43.876s][info][gc,phases] GC(5) O: Concurrent Process Non-Strong 2.240ms
+[2026-12-21T16:35:10.277-0500][43.876s][info][gc,phases] GC(5) O: Concurrent Reset Relocation Set 0.000ms
+[2026-12-21T16:35:10.278-0500][43.876s][info][gc,phases] GC(5) O: Concurrent Select Relocation Set 0.691ms
+[2026-12-21T16:35:10.279-0500][43.877s][info][gc,phases] GC(5) O: Concurrent Remap Roots 0.913ms
+[2026-12-21T16:35:10.279-0500][43.877s][info][gc,phases] GC(5) O: Pause Relocate Start 0.008ms
+[2026-12-21T16:35:10.285-0500][43.883s][info][gc,phases] GC(5) O: Concurrent Relocate 6.004ms
+[2026-12-21T16:35:10.285-0500][43.883s][info][gc,phases] GC(5) O: Old Generation 822M(5%)->844M(5%) 0.022s
+[2026-12-21T16:35:10.285-0500][43.883s][info][gc       ] GC(5) Major Collection (Proactive) 12512M(76%)->844M(5%) 0.400s
+[2026-12-21T16:35:18.614-0500][52.212s][info][gc       ] GC(6) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:18.614-0500][52.212s][info][gc,phases] GC(6) y: Young Generation
+[2026-12-21T16:35:18.614-0500][52.213s][info][gc,phases] GC(6) y: Pause Mark Start 0.016ms
+[2026-12-21T16:35:18.959-0500][52.557s][info][gc,phases] GC(6) y: Concurrent Mark 344.685ms
+[2026-12-21T16:35:18.959-0500][52.557s][info][gc,phases] GC(6) y: Pause Mark End 0.012ms
+[2026-12-21T16:35:18.959-0500][52.557s][info][gc,phases] GC(6) y: Concurrent Mark Free 0.007ms
+[2026-12-21T16:35:18.959-0500][52.558s][info][gc,phases] GC(6) y: Concurrent Reset Relocation Set 0.353ms
+[2026-12-21T16:35:18.963-0500][52.561s][info][gc,phases] GC(6) y: Concurrent Select Relocation Set 3.216ms
+[2026-12-21T16:35:18.963-0500][52.561s][info][gc,phases] GC(6) y: Pause Relocate Start 0.012ms
+[2026-12-21T16:35:19.087-0500][52.685s][info][gc,phases] GC(6) y: Concurrent Relocate 123.974ms
+[2026-12-21T16:35:19.087-0500][52.685s][info][gc,phases] GC(6) y: Young Generation 14276M(87%)->966M(6%) 0.473s
+[2026-12-21T16:35:19.087-0500][52.685s][info][gc       ] GC(6) Minor Collection (Allocation Rate) 14276M(87%)->966M(6%) 0.473s
+[2026-12-21T16:35:27.342-0500][60.941s][info][gc       ] GC(7) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:27.342-0500][60.941s][info][gc,phases] GC(7) y: Young Generation
+[2026-12-21T16:35:27.342-0500][60.941s][info][gc,phases] GC(7) y: Pause Mark Start 0.009ms
+[2026-12-21T16:35:27.614-0500][61.212s][info][gc,phases] GC(7) y: Concurrent Mark 271.366ms
+[2026-12-21T16:35:27.614-0500][61.212s][info][gc,phases] GC(7) y: Pause Mark End 0.012ms
+[2026-12-21T16:35:27.614-0500][61.212s][info][gc,phases] GC(7) y: Concurrent Mark Free 0.005ms
+[2026-12-21T16:35:27.614-0500][61.213s][info][gc,phases] GC(7) y: Concurrent Reset Relocation Set 0.327ms
+[2026-12-21T16:35:27.618-0500][61.216s][info][gc,phases] GC(7) y: Concurrent Select Relocation Set 3.532ms
+[2026-12-21T16:35:27.618-0500][61.216s][info][gc,phases] GC(7) y: Pause Relocate Start 0.011ms
+[2026-12-21T16:35:27.730-0500][61.329s][info][gc,phases] GC(7) y: Concurrent Relocate 112.241ms
+[2026-12-21T16:35:27.730-0500][61.329s][info][gc,phases] GC(7) y: Young Generation 14278M(87%)->808M(5%) 0.388s
+[2026-12-21T16:35:27.730-0500][61.329s][info][gc       ] GC(7) Minor Collection (Allocation Rate) 14278M(87%)->808M(5%) 0.388s
+[2026-12-21T16:35:36.242-0500][69.841s][info][gc       ] GC(8) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:36.242-0500][69.841s][info][gc,phases] GC(8) y: Young Generation
+[2026-12-21T16:35:36.243-0500][69.841s][info][gc,phases] GC(8) y: Pause Mark Start 0.012ms
+[2026-12-21T16:35:36.517-0500][70.116s][info][gc,phases] GC(8) y: Concurrent Mark 274.721ms
+[2026-12-21T16:35:36.517-0500][70.116s][info][gc,phases] GC(8) y: Pause Mark End 0.011ms
+[2026-12-21T16:35:36.517-0500][70.116s][info][gc,phases] GC(8) y: Concurrent Mark Free 0.001ms
+[2026-12-21T16:35:36.518-0500][70.116s][info][gc,phases] GC(8) y: Concurrent Reset Relocation Set 0.246ms
+[2026-12-21T16:35:36.521-0500][70.119s][info][gc,phases] GC(8) y: Concurrent Select Relocation Set 3.374ms
+[2026-12-21T16:35:36.521-0500][70.120s][info][gc,phases] GC(8) y: Pause Relocate Start 0.004ms
+[2026-12-21T16:35:36.639-0500][70.238s][info][gc,phases] GC(8) y: Concurrent Relocate 118.014ms
+[2026-12-21T16:35:36.639-0500][70.238s][info][gc,phases] GC(8) y: Young Generation 14522M(89%)->840M(5%) 0.397s
+[2026-12-21T16:35:36.639-0500][70.238s][info][gc       ] GC(8) Minor Collection (Allocation Rate) 14522M(89%)->840M(5%) 0.397s
+[2026-12-21T16:35:37.667-0500][71.265s][info][gc       ] GC(9) Major Collection (Proactive)
+[2026-12-21T16:35:37.667-0500][71.265s][info][gc,phases] GC(9) Y: Young Generation
+[2026-12-21T16:35:37.667-0500][71.266s][info][gc,phases] GC(9) Y: Pause Mark Start (Major) 0.012ms
+[2026-12-21T16:35:37.853-0500][71.451s][info][gc,phases] GC(9) Y: Concurrent Mark 185.418ms
+[2026-12-21T16:35:37.853-0500][71.451s][info][gc,phases] GC(9) Y: Pause Mark End 0.012ms
+[2026-12-21T16:35:37.853-0500][71.451s][info][gc,phases] GC(9) Y: Concurrent Mark Free 0.002ms
+[2026-12-21T16:35:37.853-0500][71.451s][info][gc,phases] GC(9) Y: Concurrent Reset Relocation Set 0.221ms
+[2026-12-21T16:35:37.856-0500][71.454s][info][gc,phases] GC(9) Y: Concurrent Select Relocation Set 2.586ms
+[2026-12-21T16:35:37.856-0500][71.454s][info][gc,phases] GC(9) Y: Pause Relocate Start 0.005ms
+[2026-12-21T16:35:37.949-0500][71.548s][info][gc,phases] GC(9) Y: Concurrent Relocate 93.501ms
+[2026-12-21T16:35:37.949-0500][71.548s][info][gc,phases] GC(9) Y: Young Generation 2498M(15%)->688M(4%) 0.282s
+[2026-12-21T16:35:37.949-0500][71.548s][info][gc,phases] GC(9) O: Old Generation
+[2026-12-21T16:35:37.962-0500][71.560s][info][gc,phases] GC(9) O: Concurrent Mark 12.722ms
+[2026-12-21T16:35:37.962-0500][71.560s][info][gc,phases] GC(9) O: Pause Mark End 0.011ms
+[2026-12-21T16:35:37.962-0500][71.560s][info][gc,phases] GC(9) O: Concurrent Mark Free 0.002ms
+[2026-12-21T16:35:37.964-0500][71.562s][info][gc,phases] GC(9) O: Concurrent Process Non-Strong 1.582ms
+[2026-12-21T16:35:37.964-0500][71.562s][info][gc,phases] GC(9) O: Concurrent Reset Relocation Set 0.001ms
+[2026-12-21T16:35:37.964-0500][71.562s][info][gc,phases] GC(9) O: Concurrent Select Relocation Set 0.230ms
+[2026-12-21T16:35:37.965-0500][71.563s][info][gc,phases] GC(9) O: Concurrent Remap Roots 0.742ms
+[2026-12-21T16:35:37.965-0500][71.563s][info][gc,phases] GC(9) O: Pause Relocate Start 0.004ms
+[2026-12-21T16:35:37.978-0500][71.577s][info][gc,phases] GC(9) O: Concurrent Relocate 13.468ms
+[2026-12-21T16:35:37.978-0500][71.577s][info][gc,phases] GC(9) O: Old Generation 688M(4%)->718M(4%) 0.029s
+[2026-12-21T16:35:37.978-0500][71.577s][info][gc       ] GC(9) Major Collection (Proactive) 2498M(15%)->718M(4%) 0.311s
+[2026-12-21T16:35:46.603-0500][80.202s][info][gc       ] GC(10) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:46.603-0500][80.202s][info][gc,phases] GC(10) y: Young Generation
+[2026-12-21T16:35:46.603-0500][80.202s][info][gc,phases] GC(10) y: Pause Mark Start 0.009ms
+[2026-12-21T16:35:46.841-0500][80.440s][info][gc,phases] GC(10) y: Concurrent Mark 237.808ms
+[2026-12-21T16:35:46.841-0500][80.440s][info][gc,phases] GC(10) y: Pause Mark End 0.011ms
+[2026-12-21T16:35:46.841-0500][80.440s][info][gc,phases] GC(10) y: Concurrent Mark Free 0.005ms
+[2026-12-21T16:35:46.841-0500][80.440s][info][gc,phases] GC(10) y: Concurrent Reset Relocation Set 0.058ms
+[2026-12-21T16:35:46.844-0500][80.442s][info][gc,phases] GC(10) y: Concurrent Select Relocation Set 2.445ms
+[2026-12-21T16:35:46.844-0500][80.442s][info][gc,phases] GC(10) y: Pause Relocate Start 0.005ms
+[2026-12-21T16:35:46.950-0500][80.548s][info][gc,phases] GC(10) y: Concurrent Relocate 105.836ms
+[2026-12-21T16:35:46.950-0500][80.548s][info][gc,phases] GC(10) y: Young Generation 14610M(89%)->778M(5%) 0.347s
+[2026-12-21T16:35:46.950-0500][80.548s][info][gc       ] GC(10) Minor Collection (Allocation Rate) 14610M(89%)->778M(5%) 0.347s
+[2026-12-21T16:35:55.668-0500][89.267s][info][gc       ] GC(11) Minor Collection (Allocation Rate)
+[2026-12-21T16:35:55.668-0500][89.267s][info][gc,phases] GC(11) y: Young Generation
+[2026-12-21T16:35:55.669-0500][89.267s][info][gc,phases] GC(11) y: Pause Mark Start 0.012ms
+[2026-12-21T16:35:55.946-0500][89.544s][info][gc,phases] GC(11) y: Concurrent Mark 277.207ms
+[2026-12-21T16:35:55.946-0500][89.544s][info][gc,phases] GC(11) y: Pause Mark End 0.011ms
+[2026-12-21T16:35:55.946-0500][89.544s][info][gc,phases] GC(11) y: Concurrent Mark Free 0.003ms
+[2026-12-21T16:35:55.946-0500][89.545s][info][gc,phases] GC(11) y: Concurrent Reset Relocation Set 0.213ms
+[2026-12-21T16:35:55.949-0500][89.547s][info][gc,phases] GC(11) y: Concurrent Select Relocation Set 2.800ms
+[2026-12-21T16:35:55.949-0500][89.547s][info][gc,phases] GC(11) y: Pause Relocate Start 0.010ms
+[2026-12-21T16:35:56.073-0500][89.671s][info][gc,phases] GC(11) y: Concurrent Relocate 123.507ms
+[2026-12-21T16:35:56.073-0500][89.671s][info][gc,phases] GC(11) y: Young Generation 14816M(90%)->852M(5%) 0.405s
+[2026-12-21T16:35:56.073-0500][89.671s][info][gc       ] GC(11) Minor Collection (Allocation Rate) 14816M(90%)->852M(5%) 0.405s

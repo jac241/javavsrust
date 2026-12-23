@@ -1,0 +1,66 @@
+{
+  "variant": "Java 28 EA (G1GC -Xmx8g, Valhalla)",
+  "runtime": "java",
+  "runtime_version": "28-ea+21-1707",
+  "valhalla_enabled": true,
+  "config": {
+    "threads": 12,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 2500000,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 8.74,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 1562,
+    "cell_crossings": 41450421,
+    "end_active_drivers": 100000
+  },
+  "throughput": {
+    "elapsed_sec": 60.005126,
+    "total_ops": 150012563,
+    "ops_per_sec": 2499995.79,
+    "gps_ops": 89999210,
+    "nearby_ops": 30011155,
+    "match_ops": 22505705,
+    "churn_ops": 7496493,
+    "blackhole": 66845004
+  },
+  "latency_ns": {
+    "all": {"count":150012563,"mean":80395.01,"p50":3597,"p90":26719,"p99":3514367,"p999":5349375,"p9999":6057983,"max":7094271},
+    "gps_update": {"count":89999210,"mean":78113.22,"p50":683,"p90":22591,"p99":3510271,"p999":5345279,"p9999":6053887,"max":7090175},
+    "nearby_query": {"count":30011155,"mean":84024.26,"p50":6727,"p90":29839,"p99":3526655,"p999":5353471,"p9999":6057983,"max":7094271},
+    "match_and_route": {"count":22505705,"mean":85375.62,"p50":7463,"p90":35167,"p99":3520511,"p999":5357567,"p9999":6082559,"max":7094271},
+    "pool_churn": {"count":7496493,"mean":78307.23,"p50":760,"p90":22543,"p99":3514367,"p999":5345279,"p9999":6037503,"max":7045119}
+  },
+  "cpu_measured": {
+    "user_sec": 720.8800,
+    "sys_sec": 0.2100,
+    "total_sec": 721.0900,
+    "ns_per_op": 4806.86
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 12.3100,
+    "jit_vm_threads_sec": 0.1600,
+    "worker_threads_sec": 708.4700,
+    "other_threads_sec": 0.0300
+  },
+  "memory_mib": {
+    "avg_rss": 1480.34,
+    "peak_measured_rss": 1561.19,
+    "vm_hwm": 1649.14
+  },
+  "gc": {
+    "available": true,
+    "collections": 119,
+    "time_ms": 612
+  },
+  "measure_window_epoch_ns": {
+    "start": 1797888616362927997,
+    "end": 1797888676368060337
+  }
+}

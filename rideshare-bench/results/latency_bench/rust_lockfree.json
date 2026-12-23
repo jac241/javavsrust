@@ -1,0 +1,62 @@
+{
+  "variant": "Rust (rustc 1.100.1 (20ddd0171 2026-11-25), Lock-Free + jemalloc)",
+  "runtime": "rust",
+  "runtime_version": "stable",
+  "valhalla_enabled": false,
+  "config": {
+    "threads": 12,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 2500000,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 8.81,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 1148,
+    "cell_crossings": 41456530,
+    "end_active_drivers": 100001
+  },
+  "throughput": {
+    "elapsed_sec": 60.000378,
+    "total_ops": 150000911,
+    "ops_per_sec": 2499999.43,
+    "gps_ops": 90006807,
+    "nearby_ops": 29997203,
+    "match_ops": 22495241,
+    "churn_ops": 7501660,
+    "blackhole": 2619933300
+  },
+  "latency_ns": {
+    "all": {"count":150000911,"mean":7472.76,"p50":2117,"p90":14791,"p99":64767,"p999":279295,"p9999":4833279,"max":9666559},
+    "gps_update": {"count":90006807,"mean":5913.15,"p50":664,"p90":11143,"p99":62367,"p999":276223,"p9999":4837375,"max":9666559},
+    "nearby_query": {"count":29997203,"mean":9766.81,"p50":4175,"p90":17439,"p99":66687,"p999":284671,"p9999":4943871,"max":9650175},
+    "match_and_route": {"count":22495241,"mean":11173.55,"p50":5235,"p90":21055,"p99":71103,"p999":285951,"p9999":4714495,"max":9666559},
+    "pool_churn": {"count":7501660,"mean":5914.45,"p50":824,"p90":11151,"p99":62175,"p999":271103,"p9999":4689919,"max":9658367}
+  },
+  "cpu_measured": {
+    "user_sec": 666.1500,
+    "sys_sec": 37.7100,
+    "total_sec": 703.8600,
+    "ns_per_op": 4692.37
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 0.0000,
+    "jit_vm_threads_sec": 0.0000,
+    "worker_threads_sec": 703.8400,
+    "other_threads_sec": 0.0100
+  },
+  "memory_mib": {
+    "avg_rss": 95.09,
+    "peak_measured_rss": 101.47,
+    "vm_hwm": 104.53
+  },
+  "gc": {
+    "available": false,
+    "collections": 0,
+    "time_ms": 0
+  }
+}

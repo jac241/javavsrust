@@ -1,0 +1,51 @@
+{
+  "variant": "Rust (rustc 1.90.0 (1159e78c4 2025-09-14), Moka 0.12)",
+  "runtime": "rust",
+  "runtime_version": "stable",
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "capacity": 250000,
+    "keyspace": 2000000,
+    "alpha": 0.9900,
+    "ttl_sec": 5,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "throughput": {
+    "elapsed_sec": 60.000153,
+    "total_ops": 99550953,
+    "ops_per_sec": 1659178.31,
+    "get_ops": 84625257,
+    "get_hits": 60093650,
+    "get_misses": 24531607,
+    "get_hit_rate_pct": 71.01,
+    "insert_ops": 9951317,
+    "invalidate_ops": 4974379,
+    "end_cache_size": 247476,
+    "blackhole": -3488606462528495280
+  },
+  "latency_ns": {
+    "all": {"count":99550953,"mean":9409.33,"p50":810,"p90":5083,"p99":128895,"p999":943103,"p9999":2793471,"max":13991935},
+    "get": {"count":84625257,"mean":7967.62,"p50":690,"p90":4743,"p99":122815,"p999":935423,"p9999":2826239,"max":13991935},
+    "insert": {"count":9951317,"mean":20270.36,"p50":2301,"p90":14503,"p99":717311,"p999":992767,"p9999":2777087,"max":7442431},
+    "invalidate": {"count":4974379,"mean":12208.38,"p50":911,"p90":5903,"p99":204671,"p999":968191,"p9999":1846271,"max":7053311}
+  },
+  "cpu_measured": {
+    "user_sec": 308.7900,
+    "sys_sec": 35.5500,
+    "total_sec": 344.3400,
+    "ns_per_op": 3458.93
+  },
+  "memory_mib": {
+    "avg_rss": 566.72,
+    "peak_measured_rss": 568.05,
+    "vm_hwm": 568.05
+  },
+  "gc": {
+    "available": false,
+    "collections": 0,
+    "time_ms": 0
+  }
+}

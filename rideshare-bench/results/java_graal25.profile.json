@@ -1,0 +1,54 @@
+{
+  "profiler": "JFR (CPUTimeSample + /proc/self/task)",
+  "total_measured_cpu_sec": 984.3200,
+  "total_ops": 262535004,
+  "samples_total": 95229,
+  "samples_worker": 95224,
+  "samples_failed_or_unwound": 0,
+  "thread_groups_cpu_sec": {
+    "gc_threads": 26.8500,
+    "jit_vm_threads": 3.4100,
+    "worker_threads": 954.0200,
+    "other_threads": 0.0400
+  },
+  "buckets_cpu_sec": {
+    "memory_gc_reclaim": 26.8500,
+    "memory_alloc_copy": 0.2304,
+    "concurrency_sync": 231.8025,
+    "app_logic": 668.2769,
+    "harness_overhead": 51.6764,
+    "runtime_kernel_other": 5.4838
+  },
+  "rollup_pct": {
+    "memory_management": 2.75,
+    "concurrency_sync": 23.55,
+    "app_logic": 67.89,
+    "runtime_harness_os": 5.81
+  },
+  "jfr_extra": {
+    "available": true,
+    "alloc_total_bytes": 543724339616,
+    "alloc_gib_per_sec": 8.439,
+    "alloc_bytes_per_op": 2071.1,
+    "gc_pause_count": 154,
+    "gc_pause_total_ms": 1.89,
+    "gc_pause_max_ms": 0.029,
+    "gc_concurrent_count": 275,
+    "gc_concurrent_total_ms": 24140.63,
+    "zgc_alloc_stall_count": 0,
+    "zgc_alloc_stall_total_ms": 0.00,
+    "top_alloc_classes": [{"name": "java.lang.Long", "pct": 67.06}, {"name": "rideshare.model.Candidate", "pct": 20.35}, {"name": "long[]", "pct": 3.39}, {"name": "rideshare.DriverState", "pct": 2.92}, {"name": "rideshare.model.Breadcrumb[]", "pct": 2.39}]
+  },
+  "top_hotspots": [
+    {"symbol": "rideshare.DriverPool.collectCandidates", "bucket": "app_logic", "samples": 40906, "pct_of_worker": 42.96},
+    {"symbol": "java.util.concurrent.ConcurrentHashMap.get", "bucket": "concurrency_sync", "samples": 16836, "pct_of_worker": 17.68},
+    {"symbol": "rideshare.RoadGraph.route", "bucket": "app_logic", "samples": 12738, "pct_of_worker": 13.38},
+    {"symbol": "rideshare.DriverPool.sortCandidatesByDist", "bucket": "app_logic", "samples": 4195, "pct_of_worker": 4.41},
+    {"symbol": "org.eclipse.collections.impl.list.mutable.primitive.IntArrayList.add", "bucket": "app_logic", "samples": 4000, "pct_of_worker": 4.20},
+    {"symbol": "java.util.concurrent.ConcurrentHashMap.computeIfPresent", "bucket": "concurrency_sync", "samples": 2797, "pct_of_worker": 2.94},
+    {"symbol": "java.util.random.RandomGenerator.nextInt", "bucket": "harness_overhead", "samples": 1745, "pct_of_worker": 1.83},
+    {"symbol": "org.eclipse.collections.impl.list.mutable.primitive.IntArrayList.set", "bucket": "app_logic", "samples": 1623, "pct_of_worker": 1.70},
+    {"symbol": "rideshare.DriverPool.gpsUpdate", "bucket": "app_logic", "samples": 1514, "pct_of_worker": 1.59},
+    {"symbol": "jdk.internal.util.random.RandomSupport.boundedNextInt", "bucket": "harness_overhead", "samples": 1368, "pct_of_worker": 1.44}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "variant": "Rust (rustc 1.90.0 (1159e78c4 2025-09-14), Lock-Free + jemalloc)",
+  "runtime": "rust",
+  "runtime_version": "rustc 1.90.0 (1159e78c4 2025-09-14)",
+  "valhalla_enabled": false,
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 8.94,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 2642,
+    "cell_crossings": 61233488,
+    "end_active_drivers": 100003
+  },
+  "throughput": {
+    "elapsed_sec": 60.000095,
+    "total_ops": 221551773,
+    "ops_per_sec": 3692523.71,
+    "gps_ops": 132938720,
+    "nearby_ops": 44308714,
+    "match_ops": 33226064,
+    "churn_ops": 11078275,
+    "blackhole": 117445721
+  },
+  "latency_ns": {
+    "all": {"count":221551773,"mean":4262.78,"p50":3741,"p90":8863,"p99":21471,"p999":52767,"p9999":106303,"max":15417343},
+    "gps_update": {"count":132938720,"mean":3278.72,"p50":790,"p90":7751,"p99":12943,"p999":37343,"p9999":104703,"max":15417343},
+    "nearby_query": {"count":44308714,"mean":5610.20,"p50":3881,"p90":11367,"p99":24911,"p999":39135,"p9999":69055,"max":15212543},
+    "match_and_route": {"count":33226064,"mean":6646.48,"p50":4671,"p90":13175,"p99":35487,"p999":75711,"p9999":122111,"max":14073855},
+    "pool_churn": {"count":11078275,"mean":3533.07,"p50":3271,"p90":8263,"p99":13367,"p999":28511,"p9999":102207,"max":1553407}
+  },
+  "cpu_measured": {
+    "user_sec": 884.6400,
+    "sys_sec": 55.2400,
+    "total_sec": 939.8800,
+    "ns_per_op": 4242.26
+  },
+  "memory_mib": {
+    "avg_rss": 107.17,
+    "peak_measured_rss": 116.71,
+    "vm_hwm": 117.78
+  },
+  "gc": {
+    "available": false,
+    "collections": 0,
+    "time_ms": 0
+  }
+}

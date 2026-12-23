@@ -1,0 +1,23 @@
+	Command being timed: "java -XX:+UseZGC -XX:+ZAdaptiveHeapSizing -Xlog:jfr*=off -XX:StartFlightRecording=filename=/home/jac241/git/jac241/javavsrust/rideshare-bench/results/java_identity.jfr,jdk.CPUTimeSample#enabled=true,jdk.CPUTimeSample#throttle=10ms,jdk.ObjectAllocationSample#enabled=true,jdk.ObjectAllocationSample#throttle=1000/s,jdk.GCPhasePause#enabled=true,jdk.GCPhaseConcurrent#enabled=true,jdk.ZAllocationStall#enabled=true -cp /home/jac241/git/jac241/javavsrust/rideshare-bench/java-bench/target-identity/classes:/home/jac241/git/jac241/javavsrust/rideshare-bench/java-bench/target-identity/dependency/* rideshare.RideshareBench --threads 16 --warmup 30 --duration 60 --drivers 100000 --ttl 10 --rate 0 --seed 42 --variant Java 28 EA (ZGC Adaptive, Identity)"
+	User time (seconds): 1462.20
+	System time (seconds): 23.65
+	Percent of CPU this job got: 1627%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:31.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 22842064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 7617150
+	Voluntary context switches: 246021
+	Involuntary context switches: 28840
+	Swaps: 0
+	File system inputs: 2024
+	File system outputs: 9144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

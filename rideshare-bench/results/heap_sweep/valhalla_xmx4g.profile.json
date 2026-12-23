@@ -1,0 +1,54 @@
+{
+  "profiler": "JFR (CPUTimeSample + /proc/self/task)",
+  "total_measured_cpu_sec": 1015.0400,
+  "total_ops": 310443244,
+  "samples_total": 95225,
+  "samples_worker": 95222,
+  "samples_failed_or_unwound": 0,
+  "thread_groups_cpu_sec": {
+    "gc_threads": 59.7100,
+    "jit_vm_threads": 2.0500,
+    "worker_threads": 953.2300,
+    "other_threads": 0.0500
+  },
+  "buckets_cpu_sec": {
+    "memory_gc_reclaim": 59.7100,
+    "memory_alloc_copy": 6.5269,
+    "concurrency_sync": 319.1181,
+    "app_logic": 607.8541,
+    "harness_overhead": 18.8500,
+    "runtime_kernel_other": 2.9809
+  },
+  "rollup_pct": {
+    "memory_management": 6.53,
+    "concurrency_sync": 31.44,
+    "app_logic": 59.88,
+    "runtime_harness_os": 2.15
+  },
+  "jfr_extra": {
+    "available": true,
+    "alloc_total_bytes": 211588870704,
+    "alloc_gib_per_sec": 3.284,
+    "alloc_bytes_per_op": 681.6,
+    "gc_pause_count": 466,
+    "gc_pause_total_ms": 5.14,
+    "gc_pause_max_ms": 0.035,
+    "gc_concurrent_count": 872,
+    "gc_concurrent_total_ms": 30656.16,
+    "zgc_alloc_stall_count": 0,
+    "zgc_alloc_stall_total_ms": 0.00,
+    "top_alloc_classes": [{"name": "rideshare.model.Candidate", "pct": 61.21}, {"name": "long[]", "pct": 9.80}, {"name": "rideshare.DriverState", "pct": 8.19}, {"name": "rideshare.model.Breadcrumb[]", "pct": 7.42}, {"name": "rideshare.model.Breadcrumb", "pct": 2.66}]
+  },
+  "top_hotspots": [
+    {"symbol": "rideshare.DriverPool.collectCandidates", "bucket": "app_logic", "samples": 35012, "pct_of_worker": 36.77},
+    {"symbol": "java.util.concurrent.ConcurrentHashMap.get", "bucket": "concurrency_sync", "samples": 22002, "pct_of_worker": 23.11},
+    {"symbol": "rideshare.PrimitiveMinHeap.push", "bucket": "app_logic", "samples": 16013, "pct_of_worker": 16.82},
+    {"symbol": "rideshare.SpatialGrid.addDriver", "bucket": "concurrency_sync", "samples": 5634, "pct_of_worker": 5.92},
+    {"symbol": "rideshare.DriverPool.sortCandidatesByDist", "bucket": "app_logic", "samples": 5245, "pct_of_worker": 5.51},
+    {"symbol": "java.util.concurrent.ConcurrentHashMap.computeIfPresent", "bucket": "concurrency_sync", "samples": 3415, "pct_of_worker": 3.59},
+    {"symbol": "rideshare.PrimitiveMinHeap.popNode", "bucket": "app_logic", "samples": 1594, "pct_of_worker": 1.67},
+    {"symbol": "rideshare.DriverPool.gpsUpdate", "bucket": "app_logic", "samples": 1417, "pct_of_worker": 1.49},
+    {"symbol": "rideshare.RideshareBench$WorkerState.run", "bucket": "harness_overhead", "samples": 1322, "pct_of_worker": 1.39},
+    {"symbol": "rideshare.DriverPool.matchAndRoute", "bucket": "app_logic", "samples": 580, "pct_of_worker": 0.61}
+  ]
+}

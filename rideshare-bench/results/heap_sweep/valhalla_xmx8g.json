@@ -1,0 +1,66 @@
+{
+  "variant": "Java 28 EA (ZGC -Xmx8g, Valhalla)",
+  "runtime": "java",
+  "runtime_version": "28-ea+21-1707",
+  "valhalla_enabled": true,
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 9.02,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 7893,
+    "cell_crossings": 92556016,
+    "end_active_drivers": 100000
+  },
+  "throughput": {
+    "elapsed_sec": 60.005459,
+    "total_ops": 334961049,
+    "ops_per_sec": 5582176.23,
+    "gps_ops": 200964183,
+    "nearby_ops": 66998712,
+    "match_ops": 50258041,
+    "churn_ops": 16740113,
+    "blackhole": 995612151
+  },
+  "latency_ns": {
+    "all": {"count":334961049,"mean":2796.16,"p50":590,"p90":7231,"p99":24575,"p999":58079,"p9999":116223,"max":5603327},
+    "gps_update": {"count":200964183,"mean":463.54,"p50":410,"p90":760,"p99":1330,"p999":2761,"p9999":7123,"max":5603327},
+    "nearby_query": {"count":66998712,"mean":6335.68,"p50":4591,"p90":12087,"p99":27615,"p999":47967,"p9999":91903,"max":2848767},
+    "match_and_route": {"count":50258041,"mean":8160.89,"p50":5543,"p90":15967,"p99":48383,"p999":101695,"p9999":166911,"max":2705407},
+    "pool_churn": {"count":16740113,"mean":526.64,"p50":480,"p90":880,"p99":1660,"p999":5983,"p9999":10527,"max":1737727}
+  },
+  "cpu_measured": {
+    "user_sec": 984.1900,
+    "sys_sec": 1.7100,
+    "total_sec": 985.9000,
+    "ns_per_op": 2943.33
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 27.9900,
+    "jit_vm_threads_sec": 1.8600,
+    "worker_threads_sec": 955.7100,
+    "other_threads_sec": 0.0300
+  },
+  "memory_mib": {
+    "avg_rss": 7015.18,
+    "peak_measured_rss": 7162.26,
+    "vm_hwm": 7184.82
+  },
+  "gc": {
+    "available": true,
+    "collections": 282,
+    "time_ms": 28023
+  },
+  "measure_window_epoch_ns": {
+    "start": 1797886271374780784,
+    "end": 1797886331380251540
+  }
+}

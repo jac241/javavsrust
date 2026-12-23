@@ -1,0 +1,3 @@
+[Java 28 EA (ZGC -Xmx4g, Valhalla)] Graph ready (nodes=102400, edges=414561, selfCheck=4135016, valhalla=true, fleet=100000)
+[Java 28 EA (ZGC -Xmx4g, Valhalla)] Started 16 workers (warmup=30s, duration=60s, drivers=100000, ttl=10s, rate=0)
+[Java 28 EA (ZGC -Xmx4g, Valhalla)] Warmup complete. Measuring for 60s...

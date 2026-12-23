@@ -1,0 +1,66 @@
+{
+  "variant": "Java 28 EA (ZGC -Xmx8g, Valhalla)",
+  "runtime": "java",
+  "runtime_version": "28-ea+21-1707",
+  "valhalla_enabled": true,
+  "config": {
+    "threads": 12,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 2500000,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 8.82,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 1569,
+    "cell_crossings": 41451058,
+    "end_active_drivers": 100000
+  },
+  "throughput": {
+    "elapsed_sec": 60.004960,
+    "total_ops": 150012138,
+    "ops_per_sec": 2499995.63,
+    "gps_ops": 90012722,
+    "nearby_ops": 29995932,
+    "match_ops": 22506338,
+    "churn_ops": 7497146,
+    "blackhole": 2651646936
+  },
+  "latency_ns": {
+    "all": {"count":150012138,"mean":24203.20,"p50":4227,"p90":32191,"p99":135679,"p999":3434495,"p9999":11018239,"max":18055167},
+    "gps_update": {"count":90012722,"mean":21813.52,"p50":801,"p90":28079,"p99":131839,"p999":3422207,"p9999":11010047,"max":18055167},
+    "nearby_query": {"count":29995932,"mean":27826.56,"p50":7655,"p90":35711,"p99":139135,"p999":3454975,"p9999":11001855,"max":18055167},
+    "match_and_route": {"count":22506338,"mean":29668.41,"p50":8639,"p90":41023,"p99":145279,"p999":3428351,"p9999":11042815,"max":18055167},
+    "pool_churn": {"count":7497146,"mean":21990.83,"p50":877,"p90":28047,"p99":131327,"p999":3493887,"p9999":11001855,"max":18038783}
+  },
+  "cpu_measured": {
+    "user_sec": 720.8200,
+    "sys_sec": 0.7500,
+    "total_sec": 721.5700,
+    "ns_per_op": 4810.08
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 5.4500,
+    "jit_vm_threads_sec": 0.0600,
+    "worker_threads_sec": 715.9200,
+    "other_threads_sec": 0.0300
+  },
+  "memory_mib": {
+    "avg_rss": 7763.09,
+    "peak_measured_rss": 7849.17,
+    "vm_hwm": 7961.55
+  },
+  "gc": {
+    "available": true,
+    "collections": 70,
+    "time_ms": 5439
+  },
+  "measure_window_epoch_ns": {
+    "start": 1797888803070037519,
+    "end": 1797888863075004936
+  }
+}

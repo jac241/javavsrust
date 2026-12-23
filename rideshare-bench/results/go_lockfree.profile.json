@@ -1,0 +1,104 @@
+{
+  "profiler": "go tool pprof (runtime/pprof CPU @ 100Hz)",
+  "total_measured_cpu_sec": 951.21,
+  "total_ops": 306931706,
+  "samples_total": 95030,
+  "samples_worker": 95030,
+  "samples_failed_or_unwound": 0,
+  "thread_groups_cpu_sec": {
+    "gc_threads": 0.0,
+    "jit_vm_threads": 0.0,
+    "worker_threads": 951.21,
+    "other_threads": 0.0
+  },
+  "buckets_cpu_sec": {
+    "memory_gc_reclaim": 10.1597,
+    "memory_alloc_copy": 14.7641,
+    "concurrency_sync": 254.3633,
+    "app_logic": 600.4544,
+    "harness_overhead": 42.6008,
+    "runtime_kernel_other": 28.8676
+  },
+  "rollup_pct": {
+    "memory_management": 2.62,
+    "concurrency_sync": 26.74,
+    "app_logic": 63.13,
+    "runtime_harness_os": 7.51
+  },
+  "jfr_extra": {
+    "available": true,
+    "alloc_total_bytes": 69478936296,
+    "alloc_gib_per_sec": 1.078,
+    "alloc_bytes_per_op": 226.4,
+    "gc_pause_count": 926,
+    "gc_pause_total_ms": 124.04,
+    "gc_pause_max_ms": 0.317,
+    "gc_concurrent_count": 0,
+    "gc_concurrent_total_ms": 0.0,
+    "zgc_alloc_stall_count": 0,
+    "zgc_alloc_stall_total_ms": 0.0,
+    "top_alloc_classes": []
+  },
+  "top_hotspots": [
+    {
+      "symbol": "main.(*DriverPool).collectCandidates",
+      "bucket": "app_logic",
+      "samples": 37182,
+      "pct_of_worker": 39.13
+    },
+    {
+      "symbol": "xsync.(*Map[go.shape.uint64,go.shape.*uint8]).Load",
+      "bucket": "concurrency_sync",
+      "samples": 15429,
+      "pct_of_worker": 16.24
+    },
+    {
+      "symbol": "main.(*RoadGraph).Route",
+      "bucket": "app_logic",
+      "samples": 6805,
+      "pct_of_worker": 7.16
+    },
+    {
+      "symbol": "main.(*RoadGraph).heuristic (inline)",
+      "bucket": "app_logic",
+      "samples": 4459,
+      "pct_of_worker": 4.69
+    },
+    {
+      "symbol": "main.sortCandidatesByDist (inline)",
+      "bucket": "app_logic",
+      "samples": 4422,
+      "pct_of_worker": 4.65
+    },
+    {
+      "symbol": "main.(*PrimitiveMinHeap).PopNode",
+      "bucket": "app_logic",
+      "samples": 2210,
+      "pct_of_worker": 2.33
+    },
+    {
+      "symbol": "sync/atomic.CompareAndSwapPointer",
+      "bucket": "concurrency_sync",
+      "samples": 1661,
+      "pct_of_worker": 1.75
+    },
+    {
+      "symbol": "main.(*SpatialGrid).Snapshot (inline)",
+      "bucket": "concurrency_sync",
+      "samples": 1580,
+      "pct_of_worker": 1.66
+    },
+    {
+      "symbol": "main.(*DriverPool).GpsUpdate",
+      "bucket": "app_logic",
+      "samples": 1297,
+      "pct_of_worker": 1.36
+    },
+    {
+      "symbol": "internal/sync.(*Mutex).Lock (inline)",
+      "bucket": "concurrency_sync",
+      "samples": 1268,
+      "pct_of_worker": 1.33
+    }
+  ]
+}

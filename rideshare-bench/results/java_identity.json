@@ -1,0 +1,66 @@
+{
+  "variant": "Java 28 EA (ZGC Adaptive, Identity)",
+  "runtime": "java",
+  "runtime_version": "28-ea+21-1707",
+  "valhalla_enabled": false,
+  "config": {
+    "threads": 16,
+    "warmup_sec": 30,
+    "duration_sec": 60,
+    "drivers": 100000,
+    "ttl_sec": 10,
+    "target_rate_ops": 0,
+    "seed": 42
+  },
+  "parity": {
+    "route_self_check_checksum": 4135016,
+    "avg_astar_nodes_expanded": 9.02,
+    "match_success_rate_pct": 100.00,
+    "match_cas_retries": 7128,
+    "cell_crossings": 85709292,
+    "end_active_drivers": 100003
+  },
+  "throughput": {
+    "elapsed_sec": 60.006083,
+    "total_ops": 310122895,
+    "ops_per_sec": 5168190.97,
+    "gps_ops": 186078365,
+    "nearby_ops": 62027287,
+    "match_ops": 46518951,
+    "churn_ops": 15498292,
+    "blackhole": 2566866936
+  },
+  "latency_ns": {
+    "all": {"count":310122895,"mean":3017.32,"p50":590,"p90":7943,"p99":26767,"p999":60191,"p9999":117887,"max":3147775},
+    "gps_update": {"count":186078365,"mean":474.33,"p50":410,"p90":790,"p99":1350,"p999":2731,"p9999":7123,"max":2815999},
+    "nearby_query": {"count":62027287,"mean":7165.68,"p50":5051,"p90":13887,"p99":32415,"p999":56991,"p9999":105407,"max":2105343},
+    "match_and_route": {"count":46518951,"mean":8495.66,"p50":5831,"p90":16687,"p99":48959,"p999":101951,"p9999":170751,"max":3147775},
+    "pool_churn": {"count":15498292,"mean":503.27,"p50":460,"p90":860,"p99":1540,"p999":6131,"p9999":11007,"max":743423}
+  },
+  "cpu_measured": {
+    "user_sec": 972.7500,
+    "sys_sec": 8.1500,
+    "total_sec": 980.9000,
+    "ns_per_op": 3162.94
+  },
+  "cpu_by_thread_group": {
+    "gc_threads_sec": 23.4400,
+    "jit_vm_threads_sec": 2.0100,
+    "worker_threads_sec": 954.9400,
+    "other_threads_sec": 0.0400
+  },
+  "memory_mib": {
+    "avg_rss": 21505.08,
+    "peak_measured_rss": 22096.71,
+    "vm_hwm": 22306.70
+  },
+  "gc": {
+    "available": true,
+    "collections": 134,
+    "time_ms": 22884
+  },
+  "measure_window_epoch_ns": {
+    "start": 1797550291560855721,
+    "end": 1797550351566959916
+  }
+}

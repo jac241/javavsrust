@@ -1,0 +1,3 @@
+[Oracle GraalVM 25 (ZGC, Graal JIT)] Graph ready (nodes=102400, edges=414561, selfCheck=4135016, valhalla=false, fleet=100000)
+[Oracle GraalVM 25 (ZGC, Graal JIT)] Started 16 workers (warmup=30s, duration=60s, drivers=100000, ttl=10s, rate=0)
+[Oracle GraalVM 25 (ZGC, Graal JIT)] Warmup complete. Measuring for 60s...

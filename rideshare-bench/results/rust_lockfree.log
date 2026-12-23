@@ -1,0 +1,5 @@
+[Rust (rustc 1.100.1 (20ddd0171 2026-11-25), Lock-Free + jemalloc)] Graph ready (nodes=102400, edges=414561, selfCheck=4135016, valhalla=false, fleet=100000)
+[Rust (rustc 1.100.1 (20ddd0171 2026-11-25), Lock-Free + jemalloc)] Started 16 workers (warmup=30s, duration=60s, drivers=100000, ttl=10s, rate=0)
+[Rust (rustc 1.100.1 (20ddd0171 2026-11-25), Lock-Free + jemalloc)] Warmup complete. Measuring for 60s...
+[ perf record: Woken up 57 times to write data ]
+[ perf record: Captured and wrote 17.658 MB /home/jac241/git/jac241/javavsrust/rideshare-bench/results/rust_lockfree.perf.data (462243 samples) ]
